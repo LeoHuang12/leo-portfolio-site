@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Leo Huang</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="container nav-inner">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+          <li><button class="theme-toggle" aria-label="Toggle theme" onclick="toggleTheme()">🌙</button></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <!-- About block -->
+      <section class="about-block container">
+        <div class="about-content">
+          <h1>About Me</h1>
+
+          <h2>Introduction</h2>
+          <p>
+            Hi, I'm <strong>Leo Huang</strong> – a motorsport engineer with three years of
+            experience in the Asian GT racing scene. I've worked across GT3, GT4 and
+            TCR categories, using data analytics and vehicle dynamics to help teams
+            unlock every ounce of performance on track.
+          </p>
+
+          <h2>Roles</h2>
+          <ul class="list">
+            <li>Race Engineer</li>
+            <li>Data / System Engineer</li>
+          </ul>
+
+          <h2>Skills</h2>
+          <ul class="list">
+            <li>Data-driven decision-making</li>
+            <li>Vehicle dynamics analysis</li>
+            <li>Race car system configuration (Cosworth / Bosch)</li>
+          </ul>
+        </div>
+
+        <div class="about-visual">
+          <img src="images/leo_portrait.jpg" alt="Leo portrait" />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; <span id="year"></span> Leo Huang. All rights reserved.
+    </footer>
+
+    <script>
+      // Restore theme on load
+      (function() {
+        const storedTheme = localStorage.getItem('theme');
+        if (storedTheme === 'light') {
+          document.documentElement.classList.add('light-theme');
+        }
+      })();
+
+      // Theme toggle
+      function toggleTheme() {
+        const isLight = document.documentElement.classList.toggle('light-theme');
+        localStorage.setItem('theme', isLight ? 'light' : 'dark');
+      }
+
+      // Set current year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

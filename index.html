@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leo Huang | Racing & Coding</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation bar -->
+    <nav>
+      <div class="container nav-inner">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+          <li><button class="theme-toggle" aria-label="Toggle theme" onclick="toggleTheme()">🌙</button></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero media-dimmed" style="background-image:url('images/audi_r8_gt4_race1.jpg');">
+        <div class="container">
+          <h1>Racing | Coding — By Leo Huang</h1>
+          <p class="lead">Engineering performance and developing software excellence.</p>
+          <a class="cta" href="about.html">Learn more</a>
+        </div>
+      </section>
+
+      <!-- Highlights -->
+      <section class="container">
+        <div class="highlights">
+          <article class="card">
+            <img src="images/leo_portrait.jpg" alt="Leo Huang portrait" />
+            <div class="card-body">
+              <h3>About</h3>
+              <p>Motorsport & data-driven engineering background.</p>
+              <a class="btn" href="about.html">View profile</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/yellow_porsche_grid.jpg" alt="Racing experiences" />
+            <div class="card-body">
+              <h3>Experiences</h3>
+              <p>Work across GT3/GT4/TCR — Asia’s street & circuit racing.</p>
+              <a class="btn" href="experiences.html">See events</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; <span id="year"></span> Leo Huang. All rights reserved.
+    </footer>
+
+    <script>
+      // Restore theme on load
+      (function() {
+        const storedTheme = localStorage.getItem('theme');
+        if (storedTheme === 'light') {
+          document.documentElement.classList.add('light-theme');
+        }
+      })();
+
+      // Toggle theme
+      function toggleTheme() {
+        const isLight = document.documentElement.classList.toggle('light-theme');
+        localStorage.setItem('theme', isLight ? 'light' : 'dark');
+      }
+
+      // Set current year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

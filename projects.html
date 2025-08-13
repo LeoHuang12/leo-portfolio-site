@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Leo Huang</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation bar -->
+    <nav>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./projects.html" class="active">Projects</a></li>
+        <li><a href="./experiences.html">Experiences</a></li>
+        <li><button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">☀️</button></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <h1>Projects</h1>
+      <p>These projects are works in progress. Detailed documentation will be added soon.</p>
+      <div class="projects">
+        <div class="project-card">
+          <img src="images/tcr_19_1.jpg" alt="Lap time simulation project image" />
+          <div class="card-content">
+            <h3>Laptime Simulation</h3>
+            <p>This project aims to build a simulation platform to predict lap times and optimise vehicle setup.</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="images/tcr_19_2.jpg" alt="F1 data analysis project image" />
+          <div class="card-content">
+            <h3>F1 Data Analysis</h3>
+            <p>Analysing publicly available Formula&nbsp;1 data to uncover team strategies and performance trends.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      &copy; <span id="year"></span> Leo Huang. All rights reserved.
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script src="./js/theme-toggle.js"></script>
+  </body>
+</html>

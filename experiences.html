@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Experiences | Leo Huang</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="container nav-inner">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="experiences.html" class="active">Experiences</a></li>
+          <li><button class="theme-toggle" aria-label="Toggle theme" onclick="toggleTheme()">🌙</button></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Page header -->
+      <header class="hero media-dimmed" style="background-image:url('images/parc_ferme.jpg');">
+        <div class="container">
+          <h1>Racing Experiences</h1>
+          <p class="lead">Selected highlights across Asia’s top GT and touring car series.</p>
+        </div>
+      </header>
+
+      <!-- Cards grid -->
+      <section class="container">
+        <div class="projects">
+          <article class="card">
+            <img src="images/tcr_19_1.jpg" alt="2022 Super Touring Series" />
+            <div class="card-body">
+              <h3>2022 Super Touring Series</h3>
+              <p>Different Cars, Different Challenges: Support a front‑wheel‑drive touring car at Lihpao Circuit</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/yellow_porsche_grid.jpg" alt="2023 GT World Challenge Asia" />
+            <div class="card-body">
+              <h3>2023 GT World Challenge Asia</h3>
+              <p>Served as the Data Engineer, responsible for systems and electrical on the car.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/macau_team_2023.jpg" alt="2023 Macau Grand Prix team" />
+            <div class="card-body">
+              <h3>2023 70th Macau Grand Prix</h3>
+              <p>Competed on the iconic Macau street circuit competing alongside the world’s top teams.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/audi_r8_gt4_race2.jpg" alt="2025 SRO GT Cup" />
+            <div class="card-body">
+              <h3>2025 SRO GT Cup</h3>
+              <p>Delivered a race‑winning performance through race engineering, vehicle tuning, and driving data analysis.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/corolla_cup_win.jpg" alt="GR Corolla Cup" />
+            <div class="card-body">
+              <h3>GR Corolla Cup</h3>
+              <p>Provided race engineering support that helped a rookie driver secure their first victory.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; <span id="year"></span> Leo Huang. All rights reserved.
+    </footer>
+
+    <script>
+      // Restore theme on load
+      (function() {
+        const storedTheme = localStorage.getItem('theme');
+        if (storedTheme === 'light') {
+          document.documentElement.classList.add('light-theme');
+        }
+      })();
+
+      // Toggle theme
+      function toggleTheme() {
+        const isLight = document.documentElement.classList.toggle('light-theme');
+        localStorage.setItem('theme', isLight ? 'light' : 'dark');
+      }
+
+      // Set current year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
